@@ -1,0 +1,27 @@
+{
+  "worktree": {
+    "setup": [
+      "bun install"
+    ]
+  },
+  "scripts": {
+    "dev": {
+      "type": "service",
+      "command": "bun run dev -- --port 3210",
+      "port": 3210
+    },
+    "worker": {
+      "type": "service",
+      "command": "bun run preview -- --port 3211",
+      "port": 3211
+    },
+    "test": {
+      "type": "script",
+      "command": "bun run test"
+    },
+    "watch": {
+      "type": "script",
+      "command": "bun scripts/watch.ts"
+    }
+  }
+}
